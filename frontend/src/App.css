@@ -1,0 +1,168 @@
+.wl-container {
+  width: 100%;
+  max-width: 500px;
+}
+
+.wl-card {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 24px;
+  padding: 3rem 2.5rem;
+  text-align: center;
+}
+
+.wl-badge {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(196, 160, 255, 0.9);
+  background: rgba(120, 80, 255, 0.15);
+  border: 1px solid rgba(160, 100, 255, 0.25);
+  border-radius: 100px;
+  padding: 0.4rem 1.1rem;
+  margin-bottom: 1.75rem;
+}
+
+.wl-title {
+  font-size: clamp(2.8rem, 8vw, 4.5rem);
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  background: linear-gradient(135deg, #ffffff 0%, #c084fc 60%, #818cf8 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  line-height: 1.05;
+  margin-bottom: 1.25rem;
+}
+
+.wl-subtitle {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.55);
+  margin-bottom: 2.25rem;
+  max-width: 380px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.wl-form {
+  margin-bottom: 1.25rem;
+}
+
+.wl-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+@media (min-width: 420px) {
+  .wl-input-group {
+    flex-direction: row;
+  }
+}
+
+.wl-input {
+  flex: 1;
+  padding: 0.8rem 1.1rem;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  border-radius: 12px;
+  color: #fff;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.2s, background 0.2s;
+  min-width: 0;
+}
+
+.wl-input::placeholder {
+  color: rgba(255, 255, 255, 0.3);
+}
+
+.wl-input:focus {
+  border-color: rgba(192, 132, 252, 0.55);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.wl-input:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.wl-button {
+  padding: 0.8rem 1.6rem;
+  background: linear-gradient(135deg, #7c3aed, #4f46e5);
+  border: none;
+  border-radius: 12px;
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: opacity 0.2s, transform 0.15s, box-shadow 0.2s;
+  box-shadow: 0 4px 20px rgba(124, 58, 237, 0.35);
+}
+
+.wl-button:hover:not(:disabled) {
+  opacity: 0.9;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 24px rgba(124, 58, 237, 0.5);
+}
+
+.wl-button:active:not(:disabled) {
+  transform: translateY(0);
+  box-shadow: 0 2px 12px rgba(124, 58, 237, 0.3);
+}
+
+.wl-button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.wl-error-message {
+  margin-top: 0.75rem;
+  padding: 0.65rem 1rem;
+  background: rgba(239, 68, 68, 0.12);
+  border: 1px solid rgba(239, 68, 68, 0.28);
+  border-radius: 10px;
+  color: #fca5a5;
+  font-size: 0.85rem;
+  text-align: left;
+}
+
+.wl-success-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1.5rem;
+  background: rgba(34, 197, 94, 0.1);
+  border: 1px solid rgba(34, 197, 94, 0.25);
+  border-radius: 14px;
+  margin-bottom: 1.25rem;
+}
+
+.wl-success-icon {
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.wl-success-title {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #86efac;
+}
+
+.wl-success-text {
+  font-size: 0.875rem;
+  color: rgba(134, 239, 172, 0.7);
+}
+
+.wl-footer-text {
+  font-size: 0.78rem;
+  color: rgba(255, 255, 255, 0.28);
+  letter-spacing: 0.01em;
+}
